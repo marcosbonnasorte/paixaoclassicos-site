@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paixaoclassicos.com.br/sitemap.xml
