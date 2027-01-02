@@ -156,3 +156,9 @@ nav ul,.js nav ul{flex-direction:row;padding:0;gap:28px}
 .jogo{flex-basis:260px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+.viagem-midia{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px}
+.viagem-midia .fone{flex:1 1 220px;max-width:280px;margin:0}
+.viagem-midia video{aspect-ratio:9/16;background:#000}
+.viagem-card{flex:1 1 200px;max-width:270px;border-radius:16px;box-shadow:0 20px 40px #0008;rotate:2deg}
+#mecanico{background:var(--preto)}

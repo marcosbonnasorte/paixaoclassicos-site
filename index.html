@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paixão.Clássicos | O app do seu carro clássico</title>
-<meta name="description" content="Garagem do clássico, dossiê em PDF, caminho da placa preta, mecânico em 3D e jogos. App para Android, em breve na Play Store.">
+<meta name="description" content="Garagem do clássico, viagens com mapa e vídeo, dossiê em PDF, caminho da placa preta, mecânico em 3D e jogos. App para Android, em breve na Play Store.">
 <link rel="canonical" href="https://paixaoclassicos.com.br/">
 <meta name="theme-color" content="#0c0e10">
 <meta property="og:type" content="website">
@@ -32,7 +32,7 @@
 <link rel="preload" href="/assets/fontes/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fontes/barlow-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/img/drone-poster.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="/assets/estilo.css?v=1">
+<link rel="stylesheet" href="/assets/estilo.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/config.js" defer></script>
 <script src="/assets/site.js?v=1" defer></script>
@@ -41,7 +41,7 @@
  "@context": "https://schema.org",
  "@type": "MobileApplication",
  "name": "Paixão.Clássicos",
- "description": "App para quem tem carro clássico: garagem, dossiê em PDF, caminho da placa preta, mecânico em 3D e jogos.",
+ "description": "App para quem tem carro clássico: garagem, viagens com mapa e vídeo, dossiê em PDF, caminho da placa preta, mecânico em 3D e jogos.",
  "url": "https://paixaoclassicos.com.br/",
  "image": "https://paixaoclassicos.com.br/assets/img/og.jpg",
  "operatingSystem": "Android",
@@ -57,7 +57,7 @@
 <div class="larg topo-in">
 <a class="marca" href="#inicio"><img src="/assets/img/logo.svg" width="1130" height="322" alt="Paixão.Clássicos, início"></a>
 <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu"><span aria-hidden="true"></span><b>Menu</b></button>
-<nav id="menu" aria-label="Seções do site"><ul><li><a href="#garagem">Garagem</a></li><li><a href="#mecanico">Mecânico 3D</a></li><li><a href="#dossie">Dossiê</a></li><li><a href="#jogos">Jogos</a></li><li><a href="#planos">Planos</a></li><li><a href="#perguntas">Perguntas</a></li></ul></nav>
+<nav id="menu" aria-label="Seções do site"><ul><li><a href="#garagem">Garagem</a></li><li><a href="#viagem">Viagem</a></li><li><a href="#mecanico">Mecânico 3D</a></li><li><a href="#dossie">Dossiê</a></li><li><a href="#jogos">Jogos</a></li><li><a href="#planos">Planos</a></li><li><a href="#perguntas">Perguntas</a></li></ul></nav>
 </div>
 </header>
 
@@ -115,6 +115,31 @@
 <div>
 <div class="leque"><div class="fone lado"><img src="/assets/img/historico.webp" width="560" height="1212" alt="Histórico de serviços com freios, troca de óleo e restauração" loading="lazy" decoding="async"></div><div class="fone meio"><img src="/assets/img/garagem.webp" width="560" height="1212" alt="Tela da garagem com o carro, o hodômetro e o botão de registrar serviço" loading="lazy" decoding="async"></div><div class="fone lado"><img src="/assets/img/gastos.webp" width="560" height="1212" alt="Tela de gastos com o total investido no carro" loading="lazy" decoding="async"></div></div>
 <p class="legenda">Telas do app em modo exemplo. Os dados mostrados são inventados.</p>
+</div>
+</div>
+</section>
+
+<section class="secao escuro" id="viagem" aria-labelledby="t-viagem">
+<div class="larg duas">
+<div>
+<p class="sobretitulo">Novo: modo Viagem</p>
+<h2 id="t-viagem">Pegue a estrada e leve a história junto</h2>
+<p class="lead">O app grava o caminho e transforma o passeio em cards e vídeo para mostrar à turma.</p>
+<ul class="lista">
+<li><b>Caminho pelo GPS</b>, também com a tela apagada, com um aviso aparecendo enquanto grava.</li>
+<li><b>Paradas</b> de mais de 15 minutos marcadas sozinhas.</li>
+<li><b>Fotos e vídeos</b> em cada trecho, com o seu texto.</li>
+<li><b>Vídeo em pé</b> de 15, 30 ou 60 segundos, com mapa, carro em 3D e música, ou sem música.</li>
+<li><b>Saída e chegada escondidas</b> nos cards e no vídeo, se você quiser.</li>
+<li><b>Sem GPS?</b> Dá para anotar a viagem à mão.</li>
+</ul>
+</div>
+<div>
+<div class="viagem-midia">
+<figure class="fone"><video controls playsinline preload="none" width="480" height="854" poster="/assets/img/viagem-poster.webp" aria-label="Demonstração do vídeo de uma viagem de São Paulo a Canoas, com música"><source src="/assets/video/viagem.mp4" type="video/mp4"></video></figure>
+<img class="viagem-card" src="/assets/img/viagem-card.webp" width="540" height="675" alt="Card da viagem de São Paulo a Canoas, com mapa do caminho e seis fotos" loading="lazy" decoding="async">
+</div>
+<p class="legenda">Demonstração feita pelo app, com viagem inventada e fotos ilustradas. Toque no vídeo para tocar, com som.</p>
 </div>
 </div>
 </section>
@@ -177,7 +202,7 @@
 <div class="larg estreito">
 <p class="sobretitulo">Privacidade</p>
 <h2 id="t-priv">Sua garagem fica no seu aparelho</h2>
-<p class="lead">Placa, chassi, valores e fotos que você cadastra não são enviados para nós. O app não pede conta e não tem propaganda.</p>
+<p class="lead">Placa, chassi, valores, fotos e o caminho das suas viagens não são enviados para nós. O app não pede conta e não tem propaganda.</p>
 <p>Dados de uso só são enviados se você aceitar, e nunca levam o seu nome, a placa ou as fotos. <a href="/privacidade/">Leia a política de privacidade</a>.</p>
 </div>
 </section>
